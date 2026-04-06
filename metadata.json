@@ -1,0 +1,5 @@
+{
+  "name": "Feedback Form App",
+  "description": "A polished feedback collection form with rating and category selection, built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
